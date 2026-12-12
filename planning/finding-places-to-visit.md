@@ -22,3 +22,6 @@ elsewhere.
   **Own experience (2026):** in Colombia, Wikiloc worked poorly for me in practice. Most
   trails cross private land, where the owner charges to pass, and many are poorly
   maintained. I stopped using it later in the trip.
+  **Own experience (Charta, Santander, July 2026):** a Wikiloc loop to two waterfalls
+  looked like a clean public circuit, but on the ground every way to the waterfalls led
+  through private land. I walked up the valley road instead and turned back at a stream.

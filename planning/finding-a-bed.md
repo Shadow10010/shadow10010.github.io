@@ -17,3 +17,14 @@ This is my experience, not a rulebook.
   shows more of them, including good ones.
 - **Own experience (2026):** iOverlander was already useful on my first day out of
   Medellín, but I used it only rarely until I reached Patagonia.
+
+## Wild camping
+- **Own experience (Colombia, July 2026):** on farmland, ask the people in the nearest house
+  before you pitch. Near Susacón (Boyacá) the farmers across the road said yes at once;
+  only their dogs kept me awake.
+- **Own experience (Colombia, July 2026):** leave every gate as you found it. At Laguna El
+  Salado (Norte de Santander) the gate was open when I arrived; in the morning the farmer
+  had closed it for his cattle, so I opened it to pass and closed it again behind me.
+- **Own experience (2026):** access to the same spot can depend on who is around. Other
+  travellers' reports for Laguna El Salado range from locked and refused, to a small fee,
+  to open and free, which is how I found it.
